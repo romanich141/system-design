@@ -1,0 +1,27 @@
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  min-height: var(--header-height);
+  padding: calc(8px + env(safe-area-inset-top)) var(--gutter-end) 8px var(--gutter-start);
+  background: var(--color-brand);
+  color: #fff;
+
+  // телефон боком: висоти мало, тож шапка прокручується разом зі сторінкою
+  @media (height < 500px) {
+    position: relative;
+  }
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  min-height: 44px;
+  color: #fff;
+  font-weight: 700;
+  text-decoration: none;
+  white-space: nowrap;
+}

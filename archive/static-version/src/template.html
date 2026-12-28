@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="uk"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Підручник з system design</title>
+<meta name="claude:search" content="Український підручник із system design за роадмапом roadmap.sh. Клікабельна карта всіх тем, докладні пояснення зі схемами й кодом, посилання на відео YouTube, практичні завдання для Node.js, запитання для самоперевірки, словник і формули, пошук і позначки вивченого. Кобальтова карта на першому екрані, далі білі сторінки розділів.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0a0d18);--ink:light-dark(#0c1020,#e8ebf7);--mut:light-dark(#525a70,#a0a8c2);--co:light-dark(#1240e0,#0f2a94);--ln:light-dark(#1240e0,#9db2ff);--zone:light-dark(#eef2ff,#131a33);--rule:light-dark(#d5dcf2,#28314f);--hot:#ffd84a;--cbg:light-dark(#f5f7fd,#10162b);--red:light-dark(#c42a2a,#ff8f8f)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}html{scroll-padding-top:76px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{line-height:1.15;letter-spacing:-.015em;text-wrap:balance;margin:0}h1{font-size:clamp(32px,4.6vw,50px);line-height:1.05}
+a{color:var(--ln);text-underline-offset:3px}button,input{font:inherit}
+:focus-visible{outline:3px solid var(--hot);outline-offset:2px}
+.scroll,pre{overflow-x:auto}[hidden]{display:none!important}.sub{color:var(--mut);font-size:15px;margin:6px 0 18px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+<style>
+.top{position:sticky;top:0;z-index:9;background:var(--co);color:#fff;display:flex;gap:16px;align-items:center;padding:8px max(3vw,16px)}
+.top>a{color:#fff;text-decoration:none;font-weight:700;white-space:nowrap;min-height:44px;display:flex;align-items:center}
+.find{position:relative;flex:1;max-width:460px;margin-left:auto}.find input{width:100%;height:44px;border:0;border-radius:6px;padding:0 14px;background:#fff;color:#0c1020;font-size:16px}
+#hits{position:absolute;top:50px;right:0;left:0;background:var(--bg);color:var(--ink);border:1px solid var(--rule);border-radius:6px;max-height:60vh;overflow:auto;list-style:none;margin:0;padding:6px;box-shadow:0 12px 32px #0004}
+#hits a{display:block;padding:9px 10px;color:inherit;text-decoration:none;border-radius:4px;line-height:1.3}#hits a:hover,#hits a:focus{background:var(--zone)}#hits small{display:block;color:var(--mut);font-size:14px}#hits p{margin:8px 10px}
+.cnt{white-space:nowrap;font-variant-numeric:tabular-nums;font-size:15px}
+@media(max-width:560px){.cnt{display:none}}
+</style>
+<div class="top"><a href="#home">System design</a><div class="find"><input id="q" type="search" placeholder="Знайти тему" aria-label="Знайти тему" autocomplete="off"><ul id="hits" hidden></ul></div><span class="cnt" id="cnt"></span></div>
+<style>
+#home{background:var(--co);color:#fff;padding:clamp(24px,3.5vw,48px) max(3vw,16px) 56px}#home>*{max-width:1320px;margin-inline:auto}
+.lead{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:20px 48px;align-items:end}.lead p{margin:0;max-width:60ch;color:#e3e9ff}
+.go{display:inline-flex;align-items:center;min-height:46px;padding:0 20px;background:var(--hot);color:#0c1020;font-weight:600;text-decoration:none;border-radius:6px;margin-top:16px}
+.map{columns:4 270px;column-gap:28px;margin-top:36px!important}
+.map section{break-inside:avoid;padding-bottom:26px}.map h2{font-size:19px;padding:0 0 8px}.map h2 a{color:#fff;text-decoration:none}.map h2 a:hover{text-decoration:underline}
+.map ol{list-style:none;margin:0 0 0 7px;padding:0;border-left:2px solid #ffffff66}
+.map li a{position:relative;display:block;color:#fff;text-decoration:none;padding:6px 6px 6px 22px;font-size:15.5px;line-height:1.3}
+.map li a::before{content:"";position:absolute;left:-8px;top:8px;width:14px;height:14px;border-radius:50%;background:var(--co);border:2px solid #fff}
+.map small{display:block;font-size:13.5px;color:#cdd8ff}.map li a.ok::before{background:var(--hot);border-color:var(--hot)}.map li a:hover{background:#ffffff1f}
+@media(max-width:760px){.lead{grid-template-columns:minmax(0,1fr)}}
+</style>
+<div id="home"><div class="lead"><div><h1>Підручник з system design за роадмапом roadmap.sh</h1></div><div><p>{{NT}} тем у {{NC}} розділах: {{NS}} схем із покроковим розбором, розрахунки, код, {{NQ}} запитань із відповідями, {{NL}} практичних завдань для Node.js та {{NV}} відео. Йди зверху вниз або відкрий будь-який вузол карти. Вивчені теми зафарбовуються.</p><a class="go" id="go" href="#c-start">Почати з першого розділу</a></div></div><div class="map">{{MAP}}</div></div>
+<style>
+#book{display:grid;grid-template-columns:290px minmax(0,1fr);max-width:1320px;margin:auto}
+#side{position:sticky;top:60px;height:calc(100vh - 60px);overflow:auto;padding:24px 16px 40px max(3vw,16px);border-right:1px solid var(--rule);font-size:15px;line-height:1.3}
+#side ol{list-style:none;margin:0;padding:0}#side a{display:block;padding:7px 10px;color:var(--ink);text-decoration:none;border-radius:4px}#side a:hover{background:var(--zone)}
+#side ol ol{display:none;margin:2px 0 10px 10px;border-left:1px solid var(--rule)}#side li.on>ol{display:block}#side li.on>a{font-weight:700;color:var(--ln)}#side ol ol a{color:var(--mut);padding:6px 10px}#side ol ol a.now{color:var(--ink);background:var(--zone);font-weight:600}#side a.ok::after{content:" ✓";color:var(--ln);font-weight:700}
+main{padding:36px max(3vw,16px) 80px clamp(16px,4vw,64px)}.ch{max-width:780px}.js .ch:not(.on){display:none}
+.ch>header{padding-bottom:14px}.ch>header>p:not(.sub){font-size:19px;line-height:1.55}
+.tp,.qs{padding:40px 0 12px;border-top:1px solid var(--rule);margin-top:32px}.tp>h2,.qs>h2{font-size:clamp(25px,3vw,33px)}.tp h3{font-size:20px;margin:30px 0 10px}.tp .sub{margin-top:8px}
+p,ul,ol{margin:0 0 15px}main li{margin:5px 0}
+blockquote{margin:20px 0;padding:16px 20px;background:var(--zone);border-radius:6px}blockquote p:last-child{margin:0}
+code{font:.88em "JetBrains Mono",monospace;background:var(--zone);padding:2px 5px;border-radius:4px;overflow-wrap:anywhere}
+.code{position:relative;margin:18px 0}pre{margin:0;background:var(--cbg);border:1px solid var(--rule);border-radius:6px;padding:46px 18px 16px;font:14px/1.6 "JetBrains Mono",monospace}pre code{background:none;padding:0;font:inherit;overflow-wrap:normal}
+.cp{position:absolute;right:6px;top:4px;height:36px;padding:0 12px;border:0;background:none;color:var(--ln);font-size:14px;cursor:pointer}
+.c1,.cm,.c,.ch1{color:var(--mut)}.k,.kd,.kr,.kt,.kc,.nt,.kn{color:var(--ln);font-weight:500}.s,.s1,.s2,.sb,.sx{color:light-dark(#a03800,#ffc48a)}.mi,.mf,.m{color:light-dark(#8a1c7c,#f0a5e4)}
+table{border-collapse:collapse;width:100%;font-size:15.5px;line-height:1.45;margin:6px 0 20px}th{text-align:left;font-weight:600;border-bottom:2px solid var(--ln)}td{border-bottom:1px solid var(--rule)}th,td{padding:9px 14px 9px 0;vertical-align:top}
+.flow{background:var(--zone);border-radius:6px;padding:18px;margin:18px 0 22px;display:grid;gap:12px;font-size:15px;line-height:1.3}.flow>div{display:flex;flex-wrap:wrap;gap:10px 0;align-items:center}
+.flow .n{background:var(--bg);border:1.5px solid var(--ln);border-radius:4px;padding:8px 11px}.flow .g{display:inline-flex;align-items:center;max-width:100%}
+.flow .a{display:inline-flex;flex-direction:column;align-items:center;min-width:34px;padding:0 5px;flex:none;max-width:150px;text-align:center}.flow i{font-style:normal;font-size:13px;color:var(--mut);padding-bottom:3px}.flow b{display:block;width:100%;height:2px;background:var(--ln);position:relative}.flow b::after{content:"";position:absolute;right:-2px;top:-4px;border:5px solid transparent;border-left:8px solid var(--ln);border-right:0}
+.seq{background:var(--zone);border-radius:6px;padding:16px;margin:18px 0 22px}.seq svg{display:block;margin:auto}@media(min-width:961px){.seq svg{max-width:100%;height:auto}}.seq text{font:14px Inter,sans-serif;fill:var(--ink)}.seq .st{font-size:13px;paint-order:stroke;stroke:var(--zone);stroke-width:5px}.seq .wt{font-weight:600;fill:#fff}.who{fill:var(--co)}.life{stroke:var(--rule);stroke-width:2;fill:none}.ar{stroke:var(--ln);stroke-width:1.8;fill:none}.hd{fill:var(--ln)}.xx{stroke:var(--red);stroke-width:2.5;fill:none}.lost{stroke-dasharray:5 4}
+dl{margin:0 0 20px}dt{font-weight:600}dd{margin:0 0 10px;color:var(--ink)}.plain{font-size:1.06em;border-bottom:1px solid var(--rule);padding-bottom:8px;margin-bottom:8px}.plain h3{margin-top:18px}.lab>h2{margin-bottom:16px}.gl dt{margin-top:14px}.tp details{border-top:1px solid var(--rule)}
+.res{margin-top:28px}.res h3{font-size:17px;margin:20px 0 8px}.vids{list-style:none;padding:0;display:grid;gap:8px}.vids li{margin:0}.vids a{display:grid;grid-template-columns:46px minmax(0,1fr);gap:14px;padding:12px 14px;color:inherit;text-decoration:none;border:1px solid var(--rule);border-radius:6px;line-height:1.35}.vids a:hover{border-color:var(--ln);background:var(--zone)}.vids b{font-weight:600;font-size:16px}.vids small,.vids em{display:block;font-style:normal;font-size:14.5px;color:var(--mut)}.vids em{color:var(--ink);margin-top:3px}
+.pl{width:46px;height:34px;border-radius:7px;background:#d3202a;display:grid;place-items:center;margin-top:3px}.pl::after{content:"";border:8px solid transparent;border-left:13px solid #fff;border-right:0}
+.arts{padding-left:1.2em;font-size:16px}
+.done{min-height:46px;padding:0 18px;border:2px solid var(--ln);border-radius:6px;background:none;color:var(--ln);font-weight:600;cursor:pointer;margin:8px 0}.done[aria-pressed=true]{background:var(--co);border-color:var(--co);color:#fff}
+details{border-bottom:1px solid var(--rule)}summary{cursor:pointer;font-weight:600;padding:14px 0;line-height:1.4}.qs h2{margin-bottom:10px}
+.pn{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:44px}.pn a{padding:14px 16px;background:var(--zone);border-radius:6px;text-decoration:none;font-weight:600;line-height:1.3}.pn a+a{text-align:right}.pn small{display:block;font-weight:400;color:var(--mut);font-size:14px}
+@media(max-width:960px){#book{grid-template-columns:minmax(0,1fr)}#side{display:none}main{padding-left:max(3vw,16px)}.ch{margin:auto}}
+@media(max-width:600px){body{font-size:16.5px}table{font-size:14.5px}th,td{padding-right:8px}.stack thead{display:none}.stack tr{display:block;padding:10px 0;border-bottom:1px solid var(--rule)}.stack td{display:block;border:0;padding:2px 0}.stack td:first-child{font-weight:600}.stack td:not(:first-child)::before{content:attr(data-l) ": ";color:var(--mut)}.stack td:empty{display:none}}
+</style>
+<div id="book"><nav id="side" aria-label="Зміст"><ol>{{SIDE}}</ol></nav><main>{{MAIN}}</main></div>
+<script>{
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)],KEY='sd-book-v1';
+let st={done:[],last:''};try{Object.assign(st,JSON.parse(localStorage.getItem(KEY)||'{}'))}catch{}
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(st))}catch{}};
+const topics=$$('.map li a').map(a=>({id:a.dataset.t,t:a.dataset.n,c:a.closest('section').querySelector('h2').textContent}));
+for(const t of topics){const el=document.getElementById('t-'+t.id);t.e=el.querySelector('.sub').textContent.split(' · ')[0];t.x=el.textContent.toLowerCase()}
+$$('table.stack').forEach(t=>{const h=[...t.rows[0].cells].map(c=>c.textContent);[...t.tBodies[0].rows].forEach(r=>[...r.cells].forEach((c,i)=>c.dataset.l=h[i]))});
+document.documentElement.classList.add('js');
+function paint(){
+ const n=topics.filter(t=>st.done.includes(t.id)).length;$('#cnt').textContent=`Вивчено ${n} з ${topics.length}`;
+ $$('.map li a,#side a[data-t]').forEach(a=>a.classList.toggle('ok',st.done.includes(a.dataset.t)));
+ $$('.done').forEach(b=>{const on=st.done.includes(b.dataset.t);b.setAttribute('aria-pressed',on);b.textContent=on?'Вивчено':'Позначити вивченим'});
+ const l=st.last&&topics.find(t=>t.id===st.last);if(l){$('#go').href='#t-'+l.id;$('#go').textContent='Продовжити: '+l.t}
+}
+function mark(id){$$('#side a.now').forEach(a=>a.classList.remove('now'));const a=$(`#side a[data-t="${id}"]`);if(a)a.classList.add('now')}
+function show(){
+ let el=null;try{el=document.getElementById(decodeURIComponent(location.hash.slice(1)))}catch{}
+ const ch=el?.closest('.ch');$('#home').hidden=!!ch;$('#book').hidden=!ch;
+ $$('.ch').forEach(c=>c.classList.toggle('on',c===ch));
+ $$('#side>ol>li').forEach(li=>li.classList.toggle('on',!!ch&&'c-'+li.firstElementChild.dataset.c===ch.id));
+ if(ch&&el!==ch){el.scrollIntoView();if(el.id.startsWith('t-')){mark(el.id.slice(2));st.last=el.id.slice(2);save()}}else{scrollTo(0,0);mark('')}
+ const s=$('#side li.on');if(s)$('#side').scrollTop=s.offsetTop-20;paint();
+}
+const io=new IntersectionObserver(es=>{for(const e of es)if(e.isIntersecting){const id=e.target.id.slice(2);mark(id);st.last=id;save()}},{rootMargin:'-20% 0px -70% 0px'});
+$$('.tp:not(.lab)').forEach(t=>io.observe(t));
+addEventListener('hashchange',show);show();
+document.addEventListener('click',e=>{
+ const a=e.target.closest('a[href^="#"]');if(a){$('#hits').hidden=true;if(a.getAttribute('href')===location.hash){e.preventDefault();show()}}
+ const d=e.target.closest('.done');if(d){const id=d.dataset.t;st.done=st.done.includes(id)?st.done.filter(x=>x!==id):[...st.done,id];save();paint()}
+ const c=e.target.closest('.cp');if(c)navigator.clipboard.writeText(c.nextElementSibling.textContent).then(()=>c.textContent='Скопійовано',()=>c.textContent='Не вдалося').then(()=>setTimeout(()=>c.textContent='Копіювати',1500));
+ if(!e.target.closest('.find'))$('#hits').hidden=true;
+});
+const q=$('#q'),hits=$('#hits');
+const look=()=>{const v=q.value.trim().toLowerCase();hits.hidden=!v;if(!v)return;
+ const r=topics.map(t=>[t,(t.t+' '+t.e).toLowerCase().includes(v)?2:t.x.includes(v)?1:0]).filter(x=>x[1]).sort((a,b)=>b[1]-a[1]).slice(0,12);
+ hits.innerHTML=r.length?r.map(([t])=>`<li><a href="#t-${t.id}">${t.t}<small>${t.e} · ${t.c}</small></a></li>`).join(''):'<li><p>Нічого не знайдено. Спробуй англійський термін.</p></li>'};
+q.addEventListener('input',look);q.addEventListener('focus',look);
+q.addEventListener('keydown',e=>{if(e.key==='Escape')hits.hidden=true;if(e.key==='Enter'){const a=hits.querySelector('a');if(a){a.click();q.blur()}}});
+}</script></body></html>

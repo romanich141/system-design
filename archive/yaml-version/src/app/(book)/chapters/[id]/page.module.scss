@@ -1,0 +1,39 @@
+.intro {
+  font-size: 19px;
+  line-height: 1.55;
+}
+
+.topics {
+  list-style: none;
+  padding: 0;
+  border-top: 1px solid var(--color-border);
+}
+
+.topic {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 2px 16px;
+  padding: 12px 0;
+  border-bottom: 1px solid var(--color-border);
+  color: var(--color-text);
+  font-weight: 600;
+  text-decoration: none;
+
+  &:hover span {
+    color: var(--color-accent);
+    text-decoration: underline;
+  }
+
+  small {
+    color: var(--color-muted);
+    font-size: 14.5px;
+    font-weight: 400;
+  }
+
+  &[data-done='true'] span::after {
+    content: ' ✓';
+    color: var(--color-accent);
+  }
+}

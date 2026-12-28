@@ -1,0 +1,51 @@
+.article,
+.standalone {
+  h1 {
+    font-size: clamp(30px, 4.6vw, 46px);
+    line-height: 1.08;
+    overflow-wrap: anywhere;
+  }
+
+  h2 {
+    font-size: clamp(22px, 2.6vw, 27px);
+  }
+
+  > section > h2,
+  > h2 {
+    margin: 36px 0 12px;
+  }
+}
+
+.standalone {
+  max-width: 844px;
+  margin: auto;
+  padding: 48px var(--gutter-end) 80px var(--gutter-start);
+
+  h1 {
+    margin-bottom: 16px;
+  }
+}
+
+.crumbs {
+  margin-bottom: 6px;
+  color: var(--color-muted);
+  font-size: 15px;
+}
+
+.meta {
+  margin: 8px 0 20px;
+  color: var(--color-muted);
+  font-size: 15px;
+}
+
+.term {
+  margin-bottom: 12px;
+
+  dt {
+    font-weight: 600;
+  }
+
+  dd {
+    margin: 0;
+  }
+}

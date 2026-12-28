@@ -1,0 +1,168 @@
+6-pQKhIYbEU|The Sidecar and Ambassador Patterns|Chris Reddington|41:40
+2xnpHo0eXNQ|What is an anti-corruption layer in system design?|James Eastham|0:40
+Cm7gem9mBeg|Caching Strategies: Write-Through, Write-Back, Cache-Aside|Lazy Programmer|9:01
+ylkAc9wmKhc|Layer 4 vs Layer 7 Proxying Explained with Examples|Hussein Nasser|24:23
+DBU36FbPojI|How Polling can help you with long-running tasks|Software Developer Diaries|7:34
+1KRYH75wgy4|It's All a Numbers Game: the Dirty Little Secret of Scalable Systems|GOTO Conferences|48:25
+40YrKGCw4s8|Uptime and Availability Explained|CodeLucky|5:46
+LdvduBxZRLs|Design Patterns for High Availability: What gets you 99.999% uptime?|Gaurav Sen|13:07
+_RbsFXWRZ10|What is CAP Theorem?|the roadmap|8:19
+Zgy1miPsTNs|Fail-over and High-Availability (Explained by Example)|Hussein Nasser|19:21
+a9cNgR-HIkI|Backpressure Explained Simply|Tejav Academy|9:12
+wgD9t3R3x-w|Backends For Frontends Pattern|Hussein Awad|12:11
+ETvLl-8bPbo|Caching For System Design: Redis, CDN, Cache Patterns|System Design Lab|1:05:11
+k-Yaq8AHlFA|L16: The CAP Theorem|Distributed Systems Course|7:28
+nhhfSBm6v4A|CDN - Content Delivery Network - Explained|PowerCert Animated Videos|6:20
+nWPk7rellM0|Orchestration vs. Choreography in Microservices by Laila Bougria|JetBrains|1:13:00
+w5d79vg_Mzw|Claim Check Pattern|Salesforce Architects|2:14
+HiBDZgTNpXY|Everything you need to know about HTTP Caching|the roadmap|13:33
+Fm8iUFM2iWU|L17: Consistency Models in Distributed Systems|Distributed Systems Course|18:57
+q07BGZBDo7g|What is CQRS?|ByteMonk|0:44
+kKjm4ehYiMs|AWS re:Invent 2019: Scaling up to your first 10 million users|AWS Events|56:20
+NPGEDDr5MUo|Denormalization in Database Design: When to Break Normalization|StructuredCS|12:35
+Fb_0UOD2X2I|Event Driven Architecture EXPLAINED in 15 Minutes|Modern Software Engineering|14:55
+xPmQxYIi5fA|Event Sourcing, Explained Using Football|Metaphorically Speaking|8:54
+rpqsSkTIdAw|What is Eventual Consistency?|the roadmap|5:04
+d-Bfi5qywFo|Active-Active vs Active-Passive Cluster|Hussein Nasser|11:46
+5KChrGWFcpk|Single Sign-On (SSO) Explained: SAML, OIDC & SCIM|ByteMonk|7:33
+qI_g07C_Q5I|Introduction to NoSQL, Martin Fowler|GOTO Conferences|54:51
+Yw4rkaTc0f8|gRPC Crash Course|Hussein Nasser|1:19:38
+xpDnVSmNFX0|Horizontal vs. Vertical Scaling|Gaurav Sen|7:56
+ZgdS0EUmn70|Intro to Architecture and Systems Design Interviews|Jackson Gabbard|49:15
+3HIV4MnLGCw|7.2.1 Latency and Throughput|MIT OpenCourseWare|6:17
+RcarDmgWezY|What are L4 Load Balancers and how do they work?|Arpit Bhayani|18:07
+WmzB4MJcCiU|Load Balancers Explained: Algorithms, L4 vs L7, Failover|System Design Lab|47:01
+LjC-pXALyLM|What is Layer 7 Load Balancer?|Hussein Nasser|9:04
+ibnUI-amsj8|How HAProxy acts as TCP Proxy & HTTP Proxy|Hussein Nasser|4:07
+1fN2UDbtGDQ|Load Balancer Explained|PowerCert Animated Videos|9:12
+GQzXLhB7f2Q|Message Queues: Queue vs Stream vs Event Bus|System Design Lab|34:10
+umm-MyCl3Q4|Observability Crash Course: Logs, Metrics, Traces|System Design Lab|35:49
+aqomToKg-WQ|CDN Architecture Explained: Push vs Pull, Cache Headers|Proto.Engineer|6:55
+7HaVUzmIocc|Queue: Load Leveling Pattern|Jef King|2:47
+bI8Ry6GhMSE|Database Replication Explained (in 5 Minutes)|Aced (formerly Exponent)|5:01
+RfPNuaj5Ax0|Top 5 Microservices Resilience Patterns|ByteMonk|6:48
+QmhTjsOOrlw|Remote Procedure Calls (RPC)|Neso Academy|14:31
+1SVlUJ1lk5I|What is SIEM?|Eye on Tech|2:32
+zcJWvhzkPsw|What is the Sidecar pattern and why is it heavily used|Hussein Nasser|12:12
+trkmI-cWzoU|What is Linearizability?|The Data and AI Guy|11:10
+9CIjoWPwAhU|What is Rate Limiting / API Throttling?|Be A Better Dev|16:11
+sapu2CE1W8s|Valet Key Pattern explained in plain English|cloud-monk|5:57
+V1oGVbxD8mk|Cache-Aside, Write-Through, Write-Behind|CodeLucky|6:22
+ccemOqDrc2I|Basic Caching Techniques Explained|Hussein Nasser|9:35
+2I3-lbnMXec|Bulkhead Pattern Explained|ByteMonk|6:48
+R2FT5edyKOg|Bulkhead Pattern - Fault Tolerant Microservices|Defog Tech|8:43
+dJI2saoM5_k|Circuit Breaker Pattern in Microservices|ByteMonk|9:54
+5_Bt_OEg0no|The Circuit Breaker Pattern|Nick Chapsas|7:13
+26-Lc18ORD8|Understanding Exponential Backoff|Muhammad Daif|9:22
+NByH-cau97A|Retry Strategies: Exponential Backoff & Jitter|CodeLucky|4:28
+RAyvEqtrjpE|Mitigating Thundering Herds and Retry Storms|Last Mile Developer|19:02
+d2z78guUR4g|Saga Pattern: Distributed Transactions|ByteMonk|17:18
+u4zlLm4Nacs|Compensating Transactions (part of Saga) in TypeScript|Temporal|14:58
+xv6Ljbq6me8|Competing Consumers Pattern for Scalability|CodeOpinion|6:52
+2zaY8YvwF50|Priority Queue Pattern|Hussein Awad|10:51
+GgRouX8tBxc|Sequential convoy pattern|Palash on engineering|13:18
+C6Km1ernr0c|Scheduler - Agent - Supervisor Architectural Pattern|Think. Design. Work Smart.|34:21
+Abetdn-dd0k|Scheduler Agent Supervisor pattern|Palash on engineering|12:52
+LXy2Y_lJqFE|Pipe-and-Filter Architecture|Grischa L|4:55
+algmP8MGeL4|Publisher Subscriber Pattern|ByteMonk|9:09
+TzwiGTbUSHg|How Leader Election work in Distributed Systems|ByteMonk|4:15
+uXEYuDwm7e4|Distributed Systems 6.2: Raft|Martin Kleppmann|38:09
+TE4pif__A8c|The Geode Pattern: what is it and how can it be useful|Chris Reddington|46:04
+8uaWoKkyIWk|Deployment Stamp Pattern|Hussein Awad|22:57
+8aY1ZvZproY|Health Endpoint Monitoring Pattern|Chris Reddington|15:24
+me_FwTx3ZEw|Health Monitoring in Microservice explained|ByteMonk|6:12
+BJiFd2KjRYs|The Strangler Pattern|Confluent|5:45
+-A3EtQgDn_0|Materialized views explained|ClickHouse|2:57
+WzkBZ0byoYE|Materialized View in SQL|techTFQ|16:40
+BkEu7zBWge8|DynamoDB Indexes: choosing between GSI and LSI|Amazon Web Services|6:03
+sybZADwuoiI|Secondary indexes in DynamoDB|Alex DeBrie|11:27
+e-x1G4fRzf8|External Configuration Store Pattern|Hussein Awad|13:05
+jPa9CP-KbKs|Gatekeeper Pattern|Hussein Awad|13:19
+6ULyxuHKxg8|What is API Gateway?|ByteByteGo|3:26
+8NCo1lwiqwc|Gateway Aggregation Pattern|Hussein Awad|10:21
+L2nq9_0XSLQ|Gateway Offloading Pattern|Hussein Awad|11:27
+B5c3_PzW7kE|Gateway Routing Pattern|Hussein Awad|9:17
+XzBmJvu6gpQ|The Compute Resource Consolidation Pattern|Chris Reddington|28:30
+X9cdkqBgLbs|Amazon S3 - Static Website Hosting with Custom Domain and TLS|Bryan Krausen|16:28
+i53Gi_K3o7I|20 System Design Concepts Explained in 10 Minutes|NeetCode|11:41
+SE2KF-vxvS0|System Design for Beginners (2026)|KodeKloud|1:25:37
+EWS_CIxttVw|Scalability Simply Explained in 10 Minutes|ByteByteGo|9:20
+QE3gLRjzr0U|Scalability Vs Performance of Systems|The Architecture Layer|7:32
+pouVbehfnqQ|SLAs, SLOs, and SLIs EXPLAINED in 7 Minutes|Better Stack|7:13
+Ll1TcUbQ-yk|Background Jobs, Event-Driven, Schedule-Driven & Returning Results|AK Coding|6:53
+pzDwYHRzEnk|Distributed Job Scheduler|Jordan has no life|30:28
+mpQZVYPuDGU|How a DNS Server (Domain Name System) works|PowerCert Animated Videos|6:05
+3V1R30X1vss|Push CDN vs Pull CDN and Cache Hits vs Cache Misses|Top Front Dev|8:17
+dBmxNsS3BGE|Top 6 Load Balancing Algorithms Every Developer Should Know|ByteByteGo|5:18
+gqb7LmmXuyw|Types of Load Balancing Algorithms (Animated + Code)|Anton Putra|23:03
+xo5V9g9joFs|Proxy vs Reverse Proxy vs Load Balancer|TechWorld with Nana|13:19
+RqfaTIWc3LQ|Reverse Proxy vs API Gateway vs Load Balancer|ByteByteGo|3:06
+rv4LlmLmVWk|Microservices explained - the What, Why and How?|TechWorld with Nana|18:30
+lTAcCNbJ7KE|What Are Microservices Really All About? (And When Not To Use It)|ByteByteGo|4:45
+v4u7m2Im7ng|What is Service Discovery?|A Dev' Story|8:40
+_Ss42Vb1SU4|SQL vs. NoSQL Explained (in 4 Minutes)|Aced (formerly Exponent)|4:01
+XP98YCr-iXQ|What is Database Sharding?|Anton Putra|9:05
+vccwdhfqIrI|Consistent Hashing: Easy Explanation|Hello Interview|7:14
+NDdyAgI0jlo|Federation - function partitioning|Nehemiah Kamolu|4:50
+BHwzDmr6d7s|Secret To Optimizing SQL Queries|ByteByteGo|5:57
+BIlFTFrEFOI|SQL indexing best practices|CockroachDB|4:08
+Dwt8R0KPu7k|How Key value Stores Work (Redis, DynamoDB, Memcached)?|ByteByteGo|6:00
+fmT5nlEkl3U|Redis Deep Dive w/ a Ex-Meta Senior Manager|Hello Interview|31:00
+GV9VBwH_h1U|MongoDB Explained in 10 Minutes|MongoDB|9:19
+TD3-INhm60Q|Cassandra Deep Dive w/ a Ex-Meta Staff Engineer|Hello Interview|29:51
+REVkXVxvMQE|What is a graph database? (in 10 minutes)|Neo4j|10:58
+wh98s0XhMmQ|Caching Pitfalls Every Developer Should Know|ByteByteGo|6:41
+TV-xsNjbx_g|REST API Caching Strategies Every Developer Must Know|ByteMonk|12:13
+Mx8tR03NVQc|Major Caching Strategies Explained for Beginners|Learn with Whiteboard|5:51
+syPEMXQwaYQ|using RAM to make databases FAST (the buffer pool)|Ben Dicken|14:53
+WZqGS-wczaY|Strong Consistency vs. Eventual Consistency|Shiran Afergan|6:57
+dfnuR9y4TM8|Data Consistency Patterns: Strong, Eventual & Causal|CodeLucky|4:18
+hFIkEGtW6vE|Python Celery - high level overview|SKonik|5:34
+XAccGbtl3Z8|Idempotency - What it is and How to Implement it|Alex Hyett|8:05
+m6DtqSb1BDM|Build a robust Payments service using Idempotency Keys|Arpit Bhayani|16:36
+UMwQjFzTQXw|HTTP 1 Vs HTTP 2 Vs HTTP 3!|ByteByteGo|7:37
+uwoD5YsGACg|TCP vs UDP Comparison|PowerCert Animated Videos|4:37
+jE_FcgpQ7Co|TCP vs UDP - Explaining Facts and Debunking Myths|Practical Networking|20:24
+LaDRWycC7Iw|UDP doesn't suck!|Practical Networking|11:52
+7nm1pYuKAhY|Deep Dive into REST API Design|Software Developer Diaries|12:02
+yWzKJPw_VzM|What Is GraphQL? REST vs. GraphQL|ByteByteGo|5:15
+-M8v4tXQ7Hs|How to avoid the "Noisy Neighbor" problem|Software Developer Diaries|8:21
+g8zUpax7v30|Don't do this in Azure (Antipatterns)!|Patrik's Tech Lightning|12:02
+F0aCA0-0-4E|Business Logic in the Database vs Your App|Explain Analyze|11:22
+b3R3MItyYgg|JavaScript Web Workers API Explained|logicBase Labs|24:56
+2yUnY61zdAk|Avoiding long running HTTP API requests|CodeOpinion|7:24
+6UC6btG3wVI|Asynchronous Request-Response Pattern|CodeOpinion|9:43
+s4DFikOxFd0|The Chatty Service Anti-Pattern|Jay Reboul|9:54
+lptxhwzJK1g|What is N+1 Problem and how to avoid it?|SoftWiz Circle|2:46
+qP8-5npRic0|REST vs GraphQL: Over-fetching, N+1, Caching|Dev Primer|8:11
+EZb0jMhP5as|Connection Pooling Explained for System Design Interviews|System Design Lab|18:29
+JAnQlGp2Z-s|Polyglot Persistence: Choosing the Right Database|CodeLucky|10:29
+wB9tIg209-8|Non-blocking I/O and how Node uses it|Studying With Alex|8:29
+cCOL7MC4Pl0|Jake Archibald on the web browser event loop|JSConf|35:12
+-U9E1PhrM3o|SRE Golden Signals Explained|IBM Technology|5:43
+YVhKNbQNNss|Get started with Grafana Alerting|Grafana|6:39
+hLvwoow3XTk|OpenTelemetry: Simplifying Hybrid Cloud Monitoring|IBM Technology|5:40
+gviWKCXwyvY|Context Propagation makes OpenTelemetry awesome|Lightstep|9:40
+QgSbWIrz__s|How to track and analyze user data: Product Analytics Pt. 1|Anthony Saltarelli|8:07
+Akri1BlGp10|SLO vs SLI vs SLA vs Error Budget|Tech Tutorials with Piyush|19:15
+la2q1vFA5q0|Database per Service Pattern in Microservices|Arpit Bhayani|20:09
+cxYHugyNTP0|30 Cloud Design Patterns in depth|Hussein Awad|5:40:23
+QocPWgXDMGY|Every CLOUD Design Pattern Explained in 6 Minutes|Serket Studios|5:37
+ZV5yTm4pT8g|OAuth 2 Explained In Simple Terms|ByteByteGo|4:32
+yn6CPQ9RioA|Zero Trust Explained in 4 mins|IBM Technology|3:43
+V2arOZ72d6M|Amazon S3 Presigned URLs Uploads and Downloads|Milan Jovanović|14:46
+ZpcEOsyuzFk|System Design Interview: Dima Maleev & Mate academy (українською)|Mate academy|1:02:42
+a1h2pjwEW_o|Проходження System Design Інтерв'ю: експертні рекомендації (українською)|Honchar IT|12:04
+5KkbkECPsjo|Системний дизайн у фронтенді — пояснюю просто! (українською)|WebForDevsUA|7:14
+pd7IGAZWcJg|Транзакція не врятує: розбираємо Transactional Outbox (українською)|Devs Hive|5:05
+8ZGk93yzCfA|Cache Stampede: The 'Thundering Herd' Problem|Software Interviews Prep|10:57
+i7twT3x5yv8|System Design Interview: A Step-By-Step Guide|ByteByteGo|9:54
+FkLAEAcQXcc|How to Answer Any System Design Interview (The Delivery Framework)|Hello Interview|14:22
+bJnMOqfV25k|Queue Based Load Leveling|Hussein Awad|12:05
+Xo9N25VI3VU|Best practices to architect a reliable infrastructure|CloudEnthusiasts|9:12
+JHGkaShoyNs|Greg Young - CQRS and Event Sourcing|Code on the Beach|1:03:48
+mBUCF1WGI_I|Distributed Systems 5.1: Replication|Martin Kleppmann|25:21
+FqR5vESuKe0|Latency Numbers Programmer Should Know|ByteByteGo|6:22
+1nENigGr-a0|System Design Was HARD - Until You Knew the Trade-Offs|ByteByteGo|5:09
+utdkGzmg1-Y|How to Configure Server-Level Cache on Nginx|Tony Teaches Tech|9:51
+VtG05JdHyMM|3 Security Patterns: Federated Identity, Gatekeeper, Valet Key|SoftwareDude|10:36

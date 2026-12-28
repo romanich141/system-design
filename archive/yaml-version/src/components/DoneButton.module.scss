@@ -1,0 +1,17 @@
+.button {
+  min-height: 48px;
+  margin-top: 20px;
+  padding: 0 20px;
+  border: 2px solid var(--color-accent);
+  border-radius: var(--radius);
+  background: none;
+  color: var(--color-accent);
+  font-weight: 600;
+  cursor: pointer;
+
+  &[aria-pressed='true'] {
+    border-color: var(--color-brand);
+    background: var(--color-brand);
+    color: #fff;
+  }
+}

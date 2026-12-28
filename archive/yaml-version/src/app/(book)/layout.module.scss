@@ -1,0 +1,21 @@
+.book {
+  max-width: 1320px;
+  margin: auto;
+
+  @media (width >= 1000px) {
+    display: grid;
+    grid-template-columns: 290px minmax(0, 1fr);
+  }
+}
+
+.main {
+  width: 100%;
+  max-width: 844px;
+  margin-inline: auto;
+  padding: clamp(24px, 4vw, 40px) var(--gutter-end) calc(80px + env(safe-area-inset-bottom)) var(--gutter-start);
+
+  @media (width >= 1000px) {
+    margin-inline: 0;
+    padding-inline-start: clamp(32px, 4vw, 64px);
+  }
+}

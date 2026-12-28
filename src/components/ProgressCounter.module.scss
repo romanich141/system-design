@@ -1,0 +1,11 @@
+.counter {
+  font-size: 15px;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.label {
+  @media (width < 640px) {
+    display: none;
+  }
+}

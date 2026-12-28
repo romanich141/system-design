@@ -1,0 +1,60 @@
+.resources h2 {
+  margin: 36px 0 12px;
+}
+
+.videos {
+  display: grid;
+  gap: 8px;
+  padding: 0;
+  list-style: none;
+
+  a {
+    display: grid;
+    grid-template-columns: 46px minmax(0, 1fr);
+    gap: 14px;
+    padding: 12px 14px;
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius);
+    color: inherit;
+    font-size: 15px;
+    line-height: 1.35;
+    text-decoration: none;
+
+    &:hover {
+      border-color: var(--color-accent);
+      background: var(--color-surface);
+    }
+  }
+
+  b {
+    font-size: 16px;
+    font-weight: 600;
+  }
+
+  small {
+    display: block;
+    margin-bottom: 3px;
+    color: var(--color-muted);
+    font-size: 14.5px;
+  }
+}
+
+.play {
+  display: grid;
+  place-items: center;
+  width: 46px;
+  height: 34px;
+  margin-top: 3px;
+  border-radius: 7px;
+  background: #d3202a;
+
+  &::after {
+    content: '';
+    border-block: 8px solid transparent;
+    border-inline-start: 13px solid #fff;
+  }
+}
+
+.articles li {
+  padding-block: 5px;
+}

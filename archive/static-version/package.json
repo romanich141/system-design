@@ -1,0 +1,12 @@
+{
+  "name": "system-design",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Підручник з system design за роадмапом roadmap.sh",
+  "engines": { "node": ">=22.13" },
+  "scripts": {
+    "start": "node serve.mjs",
+    "build": ".venv/bin/python src/build.py"
+  }
+}

@@ -1,0 +1,13 @@
+
+без індексу: 24.494 мс
+    SCAN orders
+    USE TEMP B-TREE FOR ORDER BY
+
+індекс (user_id): 0.266 мс
+    SEARCH orders USING INDEX a (user_id=?)
+    USE TEMP B-TREE FOR ORDER BY
+
+індекс (user_id, status, created_at): 0.020 мс
+    SEARCH orders USING INDEX b (user_id=? AND status=?)
+
+сторінка 45 000: OFFSET 7.082 мс | курсор 0.016 мс

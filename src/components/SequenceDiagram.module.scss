@@ -1,0 +1,71 @@
+.scroll {
+  margin: 18px 0 22px;
+  padding: 16px;
+  overflow-x: auto;
+  border-radius: var(--radius);
+  // тіні з країв підказують, що схему можна прокрутити
+  background:
+    linear-gradient(to right, var(--color-surface) 30%, transparent) left / 40px 100% no-repeat local,
+    linear-gradient(to left, var(--color-surface) 30%, transparent) right / 40px 100% no-repeat local,
+    linear-gradient(to right, rgb(0 0 0 / 0.2), transparent) left / 14px 100% no-repeat scroll,
+    linear-gradient(to left, rgb(0 0 0 / 0.2), transparent) right / 14px 100% no-repeat scroll,
+    var(--color-surface);
+
+  svg {
+    display: block;
+    margin: auto;
+
+    @media (width >= 640px) {
+      max-width: 100%;
+      height: auto;
+    }
+  }
+}
+
+.name,
+.message {
+  font: 14px var(--font-sans);
+  fill: var(--color-text);
+}
+
+.name {
+  font-weight: 600;
+  fill: #fff;
+}
+
+.message {
+  font-size: 13px;
+  paint-order: stroke;
+  stroke: var(--color-surface);
+  stroke-width: 5px;
+}
+
+.box {
+  fill: var(--color-brand);
+}
+
+.lifeline {
+  stroke: var(--color-border);
+  stroke-width: 2;
+}
+
+.arrow,
+.lost,
+.cross {
+  fill: none;
+  stroke: var(--color-accent);
+  stroke-width: 1.8;
+}
+
+.lost {
+  stroke-dasharray: 5 4;
+}
+
+.cross {
+  stroke: var(--color-danger);
+  stroke-width: 2.5;
+}
+
+.head {
+  fill: var(--color-accent);
+}

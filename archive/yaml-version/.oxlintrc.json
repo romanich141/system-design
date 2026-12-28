@@ -1,0 +1,8 @@
+{
+  "ignorePatterns": ["archive", "labs"],
+  "plugins": ["react", "typescript", "nextjs", "jsx-a11y"],
+  "rules": {
+    "jsx-a11y/prefer-tag-over-role": "off",
+    "jsx-a11y/no-noninteractive-tabindex": "off"
+  }
+}
