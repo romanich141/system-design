@@ -9,11 +9,12 @@
   "scripts": {
     "dev": "next dev",
     "build": "next build",
-    "start": "next start",
     "typecheck": "next typegen && tsc --noEmit",
     "lint": "oxlint",
     "test": "vitest run",
-    "lab": "node scripts/lab.mjs"
+    "lab": "node scripts/lab.mjs",
+    "preview": "next build && wrangler dev",
+    "cf:deploy": "next build && wrangler deploy"
   },
   "dependencies": {
     "@fontsource-variable/inter": "^6.0.1",
@@ -36,7 +37,8 @@
     "oxlint": "^1.100.0",
     "sass": "^2.3.0",
     "typescript": "^7.1.2",
-    "vitest": "^5.1.2"
+    "vitest": "^5.1.2",
+    "wrangler": "^4.177.0"
   },
   "packageManager": "pnpm@10.28.0"
 }

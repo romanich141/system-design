@@ -20,10 +20,25 @@ the page shows the file, the line and an example of the correct format.
 The device must be on the same Wi-Fi network as the Mac. Run `ipconfig getifaddr en0` to get the address
 of the Mac, then open `http://<address>:3000` in Safari. For an icon, use Share → Add to Home Screen.
 
-If the address of the Mac changes, start `pnpm dev` again. For faster pages, use `pnpm build && pnpm start`,
-but then you must build again after each content change.
+If the address of the Mac changes, start `pnpm dev` again.
 
 Progress is stored in the browser of each device. It is not synchronized.
+
+## Deploy to Cloudflare
+
+`pnpm build` writes a fully static site to `out/`. Cloudflare Workers serves these files, without a server or a database.
+The settings are in `wrangler.jsonc`.
+
+```bash
+pnpm wrangler login   # one time
+pnpm cf:deploy        # build and upload
+pnpm preview          # test the build locally in the Cloudflare runtime
+```
+
+To deploy on each `git push`, connect the GitHub repository in the Cloudflare dashboard:
+Workers & Pages → `system-design` → Settings → Builds. Build command: `pnpm build`. Deploy command: `pnpm wrangler deploy`.
+
+By default, everyone with the link can open the site. To restrict it, use the Access tab of the Worker.
 
 ## Content
 
